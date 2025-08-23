@@ -1,4 +1,6 @@
 
+[Task 1 report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/21949255/Task.1.report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
 
 
 # Task C.1 – Setup Report
