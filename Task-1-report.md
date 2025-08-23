@@ -64,9 +64,6 @@ P1 on AAPL (MAE ≈ 29.15, RMSE ≈ 30.16)
 - **v0.1 (CBA.AX)** shows a **tighter visual fit** to the shown dataset (trend + amplitude + turning points).
 
 
-### How we will state “better” in the report
-- **Definition:** on the **same test set**, the model with **lower MAE/RMSE** is “better” (primary criteria).  
-- **Visual support:** when metrics are similar, we also report visual alignment (trend, turning points, amplitude) for context.
 
 **Current status:** P1 on AAPL reports **MAE ≈ 29.15 / RMSE ≈ 30.16** (figure title). The v0.1 plot demonstrates good visual tracking on CBA.AX. We will complete the side-by-side metric table once both are run on the **same data**.
 
