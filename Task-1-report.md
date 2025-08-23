@@ -1,3 +1,6 @@
+
+
+
 # Task C.1 – Setup Report
 
 ## Environment
@@ -8,7 +11,7 @@
 
 # In the project root
 py -3.9 -m venv .venv
-[Task 1 report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/21949236/Task.1.report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
 
 .\.venv\Scripts\activate
 python -m pip install --upgrade pip setuptools wheel
