@@ -140,27 +140,6 @@ Per-feature MinMaxScaler kept in a dict so we can reproduce scaling / inverse-tr
 
 Design choices & trade-offs
 
-Loader agnostic du modèle : il retourne des matrices quotidiennes (n, n_features).
-Les fenêtres LSTM (samples, n_steps, n_features) seront créées en phase modelling, ce qui rend le loader réutilisable pour LR/MLP/RF/LSTM.
-
-ffill/bfill au lieu de dropna() pour ne pas briser les séquences.
-
-Scalers par feature (les échelles volume ≫ close).
-
-What to improve next (planned)
-
-Fit the scalers on train only, then apply transform on test (remove any leakage).
-
-Optional n_steps parameter to output LSTM-ready windows when needed.
-
-Smarter cache invalidation (include date range in filename or hash of parameters).
-
-Screenshots (drop your images here)
-
-Terminal output showing the dictionary split_info and array shapes
-
-
-
 
 
 Appendix — Quick test code (for the assessor)
