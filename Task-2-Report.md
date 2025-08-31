@@ -1,3 +1,9 @@
+
+[Task 2 Report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/22066334/Task.2.Report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
+
+
 Task 2 — Data loader with multi-feature processing (C2)
 Overview
 
