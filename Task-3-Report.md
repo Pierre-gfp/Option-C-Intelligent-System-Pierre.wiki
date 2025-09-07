@@ -1,5 +1,10 @@
 Task 3 Report — Data Visualisation & “Tricky” Code Explained
 
+
+[Task 3 Report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/22195363/Task.3.Report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
+
 Scope: This report summarises what I implemented for Task C.3 (visualisation), explains the less-straightforward lines of code (with references), and records the main issues I hit and how I fixed them.
 
 1) What I built (quick overview)
