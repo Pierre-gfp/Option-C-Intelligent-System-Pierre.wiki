@@ -1,3 +1,8 @@
+
+[Task 4 report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/22319338/Task.4.report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
+
 Task C.4 — Baseline sequence models and comparison
 Goal
 
