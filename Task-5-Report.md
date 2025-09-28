@@ -1,3 +1,9 @@
+
+[Task 5 Report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/22579569/Task.5.Report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
+
+
 Task C.5 — Multistep & Multivariate Forecasting
 What I tried and why
 
