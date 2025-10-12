@@ -1,3 +1,7 @@
+
+[Task 6 Report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/22868348/Task.6.Report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
 Task C.6 — Machine Learning 3 (Classical + DL Ensembling)
 1) Goal of the task
 
