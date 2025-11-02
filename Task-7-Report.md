@@ -1,3 +1,7 @@
+
+[Task 7 Report · Pierre-gfp_Option-C-Intelligent-System-Pierre Wiki.pdf](https://github.com/user-attachments/files/23289357/Task.7.Report.Pierre-gfp_Option-C-Intelligent-System-Pierre.Wiki.pdf)
+
+
 C7 — News Sentiment Features & Classification (Report)
 1) Aim and context
 
